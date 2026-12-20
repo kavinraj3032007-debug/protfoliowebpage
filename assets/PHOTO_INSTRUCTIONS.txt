@@ -1,0 +1,10 @@
+YOUR PHOTO IS ALREADY INCLUDED
+==============================
+- assets/profile.jpg  -> Used in the Hero portrait card.
+- assets/avatar.jpg   -> Used in the top-left circular navbar avatar (Gmail-style).
+
+To replace your photo later:
+1. Replace assets/profile.jpg with your new photo (lowercase filename).
+2. Replace assets/avatar.jpg with a square close-up crop (or delete avatar.jpg so
+   the navbar automatically falls back to assets/profile.jpg).
+3. Refresh the browser with Ctrl + Shift + R.

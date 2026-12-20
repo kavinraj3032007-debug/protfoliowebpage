@@ -1,0 +1,30 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Start Portfolio (Local + Network)",
+      "type": "shell",
+      "command": "python",
+      "args": [
+        "start_server.py"
+      ],
+      "windows": {
+        "command": "py",
+        "args": [
+          "-3",
+          "start_server.py"
+        ]
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      },
+      "problemMatcher": []
+    }
+  ]
+}

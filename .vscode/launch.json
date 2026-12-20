@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Portfolio (Local + Network URL)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/start_server.py",
+      "console": "integratedTerminal"
+    }
+  ]
+}
